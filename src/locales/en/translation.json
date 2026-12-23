@@ -248,7 +248,7 @@
       "linovision": "Linovision",
       "ctronics": "CTronics",
       "rtsp": "Other brand (RTSP video)",
-      "url": "Other brand (picture from a web address)",
+      "url": "Webcam, live video or picture from a web address",
       "auto": "Detect automatically"
     },
     "kind": "Type",
@@ -258,7 +258,7 @@
     "addressHelp": "Example: 192.168.1.50",
     "url": "Full address",
     "rtspHelp": "Example: rtsp://192.168.1.50:554/stream1 (without user and password)",
-    "urlHelp": "Example: http://192.168.1.50/picture.jpg (without user and password)",
+    "urlHelp": "Picture or live video (.m3u8). Example: https://example.com/webcam.jpg (without user and password)",
     "user": "Camera user",
     "password": "Camera password",
     "test": "Test the connection",
