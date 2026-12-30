@@ -225,8 +225,8 @@
     "overlays": "Sovrapposizioni",
     "dfciGrid": "Griglia DFCI",
     "onfForest": "Particelle forestali ONF",
-    "bdForest": "Tipi di bosco (Francia)",
-    "bdForestLegend": "Tipi di bosco",
+    "bdForest": "Tipologie forestali (Francia)",
+    "bdForestLegend": "Tipologie forestali",
     "bdForestDataAge": "Dati 2006–2019: tipo di vegetazione",
     "showLegend": "Mostra legenda",
     "hideLegend": "Nascondi legenda"
